@@ -1,6 +1,6 @@
-## Jersey Cyber Security Centre (JCSC)
+## Jersey Cyber Security Centre (JCSC) and Guernsey Cyber Security Centre (GCSC).
 
-JCSC is the national cyber security centrre for the Bailiwick of Jersey in the Channel Islands.
+We are the national cyber security centre for the Bailiwicks of Jersey and Guernsey in the Channel Islands.
 
 We are a "nano" national CSIRT (Cyber Security Incident Response Team).
 
