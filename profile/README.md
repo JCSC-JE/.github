@@ -7,6 +7,6 @@ We are a "nano" national CSIRT (Cyber Security Incident Response Team).
 We are a [FIRST member](https://tf-csirt.org/trusted-introducer/directory/teams/jcsc-je/) and [TF-CSIRT member](https://tf-csirt.org/trusted-introducer/directory/teams/jcsc-je/).
 
 Find out more about JCSC, contact us and verify JCSC via our [RFC2350](https://jcsc.je/about-jersey-cyber-security-centre/rfc2350/).
-Find out more about GCSC, contact us and verify JCSC via our [RFC2350](https://gcsc.gg/about-guernsey-cyber-security-centre/rfc2350/).
+Find out more about GCSC, contact us and verify GCSC via our [RFC2350](https://gcsc.gg/about-guernsey-cyber-security-centre/rfc2350/).
 
 <img width="947" alt="jcsc-je" src="https://github.com/JCSC-JE/.github/assets/119335775/6e4b0141-7e0a-45e3-96f1-95cfbdcfea47">
