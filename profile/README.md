@@ -9,4 +9,4 @@ We are a [FIRST member](https://tf-csirt.org/trusted-introducer/directory/teams/
 Find out more about JCSC, contact us and verify JCSC via our [RFC2350](https://jcsc.je/about-jersey-cyber-security-centre/rfc2350/).
 Find out more about GCSC, contact us and verify GCSC via our [RFC2350](https://gcsc.gg/about-guernsey-cyber-security-centre/rfc2350/).
 
-<img width="947" alt="jcsc-je" src="https://github.com/JCSC-JE/.github/assets/119335775/6e4b0141-7e0a-45e3-96f1-95cfbdcfea47">
+<img width="947" alt="Jersey Cyber Security Centre (JCSC) and Guernsey Cyber Security Centre (GCSC)" src="https://raw.githubusercontent.com/JCSC-JE/.github/main/profile/jcsc-gcsc-banner.png">
